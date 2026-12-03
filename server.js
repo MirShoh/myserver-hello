@@ -23,7 +23,7 @@ function page() {
   .ok{display:inline-block;background:#16a34a;color:#fff;border-radius:999px;padding:.15rem .7rem;font-size:.85rem}
 </style></head>
 <body><div class="card">
-  <span class="ok">ishlayapti</span>
+  <span class="ok">ishlayapti · zero-downtime</span>
   <h1>Salom! Bu sayt sizning kompyuteringizdan ishlayapti 🚀</h1>
   <p>Versiya: <code>${VERSION}</code></p>
   <p>Commit: <code>${COMMIT}</code></p>
