@@ -9,7 +9,7 @@ const STARTED = new Date().toISOString();
 
 function health() {
   // Return false here to simulate a broken release (used in the rollback test).
-  return false; // ROLLBACK TEST: deliberately broken release
+  return true;
 }
 
 function page() {
